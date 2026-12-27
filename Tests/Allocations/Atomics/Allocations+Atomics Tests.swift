@@ -669,7 +669,7 @@
             let lazy = ManagedAtomicLazyReference<Referenced>()
             let value = ReferencedValues.first
             Benchmark.consume(lazy.storeIfNilThenLoad(value))
-            Self.record("ManagedAtomicLazyReference.init()", expected: 1) {
+            Self.record("ManagedAtomicLazyReference.init()", expected: 0) {
                 Benchmark.consume(ManagedAtomicLazyReference<Referenced>())
             }
             Self.record("ManagedAtomicLazyReference.storeIfNilThenLoad(_:)", expected: 0) {
