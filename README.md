@@ -1,8 +1,8 @@
 # swift-atomics
 
-Building this package gives a work under the AGPL 3.0 (`LICENSE`) or under rule.codes' commercial licence, sold at https://rule.codes.
+A fork of [apple/swift-atomics](https://github.com/apple/swift-atomics) 1.3.1: its API over rule.codes' packages. Not affiliated with apple.
 
-A fork of `apple/swift-atomics`. Not affiliated with `apple`.
+The original is the work of apple, under the Apache 2.0 licence, and is available at the link above. Its code in this fork keeps that licence and its notice (`LICENSE-APACHE`). rule.codes' own code is under the AGPL 3.0 only, so the package as a whole is under the AGPL 3.0 (`LICENSE`), or under the [commercial licence](https://rule.codes/licence), which is not on sale yet.
 
 The API of Apple's [swift-atomics](https://github.com/apple/swift-atomics) 1.3.1, with its atomic strong references over rule.codes' [reference](https://github.com/rule-codes/reference).
 
@@ -48,6 +48,11 @@ The fork's own tests, in `Fork Tests`, cover what Apple's tests do not reach: th
 
 No rule.codes package depends on this one.
 
+## Notice
+
+The names, tests and the code marked above as Apple's are Apple's and the Swift project authors', under the Apache 2.0 licence with Runtime Library Exception in `LICENSE-APACHE`. Each file that comes from the upstream keeps its header, and a changed one says so.
+
 ## License
 
-This package's own code is under AGPL 3.0 only, in `LICENSE`. rule.codes sells a commercial licence for it at https://rule.codes. The names, tests and the code marked above as Apple's are Apple's and the Swift project authors', under the Apache 2.0 licence with Runtime Library Exception in `LICENSE-APACHE`. Each file that comes from the upstream keeps its header, and a changed one says so.
+- rule.codes' own code: the AGPL 3.0 only (`LICENSE`), or the [commercial licence](https://rule.codes/licence), which is not on sale yet.
+- The original's code: the Apache 2.0 licence (`LICENSE-APACHE`).
